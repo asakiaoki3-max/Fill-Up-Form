@@ -1,0 +1,58 @@
+body {
+    background: rgb(207, 102, 102);
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    display: flex;
+    padding: 10px;
+    justify-content: center;
+}
+.container{
+    background-color: rgb(132, 0, 0);
+    padding: 30px;
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgb(16, 0, 0);
+}
+h2{
+    text-align: center;
+    color: rgb(220, 124, 22);
+}
+label{
+    display: block;
+    margin-top: 10px;
+    color: rgb(220, 124, 22);
+    font-weight: bold;
+}
+
+input{
+    width: 100%;
+    padding: 8px;
+    margin-top: 8px;
+    border: 1px solid rgb(220, 124, 22);
+    border-radius: 8px;
+}
+
+select{
+    width: 106%;
+    padding: 8px;
+    margin-top: 8px;
+    border: 1px solid rgb(220, 124, 22);
+    border-radius: 8px;
+}
+
+button{
+    color: maroon;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    background-color: chocolate;
+    padding: 10px;
+    width: 106%;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+}
+
+a{
+    color: chocolate;
+    align-items: center;
+    display: inline-block;
+    width: 100%;
+}
